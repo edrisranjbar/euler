@@ -22,6 +22,7 @@ Project Euler is a series of challenging mathematical/computer programming probl
 - ✅ Problem 6: Sum Square Difference
 - ✅ Problem 7: 10001st Prime
 - ✅ Problem 8: Largest Product in a Series
+- ✅ Problem 9: Special Pythagorean Triplet
 
 ## 💻 Tech Stack
 
