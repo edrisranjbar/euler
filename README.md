@@ -14,15 +14,16 @@ Project Euler is a series of challenging mathematical/computer programming probl
 
 ## 🚀 Current Progress
 
-- ✅ Problem 1: Multiples of 3 and 5
-- ✅ Problem 2: Even Fibonacci Numbers  
-- ✅ Problem 3: Largest Prime Factor
-- ✅ Problem 4: Largest Palindrome Product
-- ✅ Problem 5: Smallest Multiple
-- ✅ Problem 6: Sum Square Difference
-- ✅ Problem 7: 10001st Prime
-- ✅ Problem 8: Largest Product in a Series
-- ✅ Problem 9: Special Pythagorean Triplet
+- ✅ Problem 01: Multiples of 3 and 5
+- ✅ Problem 02: Even Fibonacci Numbers  
+- ✅ Problem 03: Largest Prime Factor
+- ✅ Problem 04: Largest Palindrome Product
+- ✅ Problem 05: Smallest Multiple
+- ✅ Problem 06: Sum Square Difference
+- ✅ Problem 07: 10001st Prime
+- ✅ Problem 08: Largest Product in a Series
+- ✅ Problem 09: Special Pythagorean Triplet
+- ✅ Problem 10: Summation of Primes
 
 ## 💻 Tech Stack
 
