@@ -25,6 +25,7 @@ Project Euler is a series of challenging mathematical/computer programming probl
 - ✅ Problem 09: Special Pythagorean Triplet
 - ✅ Problem 10: Summation of Primes
 - ✅ Problem 11: Largest Product in a Grid
+- ✅ Problem 12: Highly Divisible Triangular Number
 
 ## 💻 Tech Stack
 
