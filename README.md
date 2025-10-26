@@ -27,6 +27,7 @@ Project Euler is a series of challenging mathematical/computer programming probl
 - ✅ Problem 11: Largest Product in a Grid
 - ✅ Problem 12: Highly Divisible Triangular Number
 - ✅ Problem 13: Large Sum
+- ✅ Problem 14: Longest Collatz Sequence
 
 ## 💻 Tech Stack
 
