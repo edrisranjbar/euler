@@ -28,6 +28,9 @@ Project Euler is a series of challenging mathematical/computer programming probl
 - ✅ Problem 12: Highly Divisible Triangular Number
 - ✅ Problem 13: Large Sum
 - ✅ Problem 14: Longest Collatz Sequence
+- ✅ Problem 15: Lattice Paths
+- ✅ Problem 16: Power Digit Sum
+- ✅ Problem 17: Number Letter Counts
 
 ## 💻 Tech Stack
 
